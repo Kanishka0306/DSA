@@ -93,6 +93,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Kanishka0306/DSA/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/Kanishka0306/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Kanishka0306/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Kanishka0306/DSA/tree/master/0213-house-robber-ii) |
@@ -108,6 +109,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Kanishka0306/DSA/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Kanishka0306/DSA/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/Kanishka0306/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0070-climbing-stairs) |
 | [0829-consecutive-numbers-sum](https://github.com/Kanishka0306/DSA/tree/master/0829-consecutive-numbers-sum) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Kanishka0306/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -212,4 +214,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kanishka0306/DSA/tree/master/0075-sort-colors) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Kanishka0306/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
