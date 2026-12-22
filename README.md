@@ -59,6 +59,7 @@
 | [0035-search-insert-position](https://github.com/Kanishka0306/DSA/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/Kanishka0306/DSA/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Kanishka0306/DSA/tree/master/0056-merge-intervals) |
+| [0063-unique-paths-ii](https://github.com/Kanishka0306/DSA/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/Kanishka0306/DSA/tree/master/0075-sort-colors) |
 | [0162-find-peak-element](https://github.com/Kanishka0306/DSA/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Kanishka0306/DSA/tree/master/0169-majority-element) |
@@ -72,6 +73,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/Kanishka0306/DSA/tree/master/0063-unique-paths-ii) |
 | [0733-flood-fill](https://github.com/Kanishka0306/DSA/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kanishka0306/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/Kanishka0306/DSA/tree/master/1631-path-with-minimum-effort) |
@@ -94,6 +96,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Kanishka0306/DSA/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Kanishka0306/DSA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Kanishka0306/DSA/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Kanishka0306/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Kanishka0306/DSA/tree/master/0213-house-robber-ii) |
