@@ -185,10 +185,12 @@
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Kanishka0306/DSA/tree/master/0101-symmetric-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Kanishka0306/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/Kanishka0306/DSA/tree/master/0101-symmetric-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Kanishka0306/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Enumeration
 |  |
 | ------- |
@@ -226,4 +228,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Kanishka0306/DSA/tree/master/0062-unique-paths) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Kanishka0306/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
