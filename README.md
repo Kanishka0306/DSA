@@ -246,4 +246,8 @@
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Kanishka0306/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Kanishka0306/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Kanishka0306/DSA/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
