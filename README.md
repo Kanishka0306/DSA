@@ -112,6 +112,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Kanishka0306/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kanishka0306/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/Kanishka0306/DSA/tree/master/0931-minimum-falling-path-sum) |
+| [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Kanishka0306/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/Kanishka0306/DSA/tree/master/1463-cherry-pickup-ii) |
 ## Shortest Path
@@ -127,6 +128,7 @@
 | [0062-unique-paths](https://github.com/Kanishka0306/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0070-climbing-stairs) |
 | [0829-consecutive-numbers-sum](https://github.com/Kanishka0306/DSA/tree/master/0829-consecutive-numbers-sum) |
+| [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Kanishka0306/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kanishka0306/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
@@ -261,4 +263,16 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Kanishka0306/DSA/tree/master/0416-partition-equal-subset-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
