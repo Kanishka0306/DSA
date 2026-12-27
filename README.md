@@ -20,6 +20,7 @@
 | [0101-symmetric-tree](https://github.com/Kanishka0306/DSA/tree/master/0101-symmetric-tree) |
 | [0207-course-schedule](https://github.com/Kanishka0306/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Kanishka0306/DSA/tree/master/0210-course-schedule-ii) |
+| [0322-coin-change](https://github.com/Kanishka0306/DSA/tree/master/0322-coin-change) |
 | [0733-flood-fill](https://github.com/Kanishka0306/DSA/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/Kanishka0306/DSA/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kanishka0306/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -67,6 +68,7 @@
 | [0169-majority-element](https://github.com/Kanishka0306/DSA/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Kanishka0306/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Kanishka0306/DSA/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/Kanishka0306/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Kanishka0306/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Kanishka0306/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0733-flood-fill](https://github.com/Kanishka0306/DSA/tree/master/0733-flood-fill) |
@@ -110,6 +112,7 @@
 | [0120-triangle](https://github.com/Kanishka0306/DSA/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Kanishka0306/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Kanishka0306/DSA/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/Kanishka0306/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Kanishka0306/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kanishka0306/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/Kanishka0306/DSA/tree/master/0931-minimum-falling-path-sum) |
@@ -263,6 +266,7 @@
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Kanishka0306/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Kanishka0306/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Kanishka0306/DSA/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
@@ -286,4 +290,8 @@
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/Kanishka0306/DSA/tree/master/3894-traffic-signal-color) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Kanishka0306/DSA/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
