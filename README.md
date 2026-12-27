@@ -120,6 +120,7 @@
 | [0931-minimum-falling-path-sum](https://github.com/Kanishka0306/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
 | [1049-last-stone-weight-ii](https://github.com/Kanishka0306/DSA/tree/master/1049-last-stone-weight-ii) |
+| [1137-n-th-tribonacci-number](https://github.com/Kanishka0306/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Kanishka0306/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/Kanishka0306/DSA/tree/master/1463-cherry-pickup-ii) |
 ## Shortest Path
@@ -136,6 +137,7 @@
 | [0070-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0070-climbing-stairs) |
 | [0829-consecutive-numbers-sum](https://github.com/Kanishka0306/DSA/tree/master/0829-consecutive-numbers-sum) |
 | [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
+| [1137-n-th-tribonacci-number](https://github.com/Kanishka0306/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Kanishka0306/DSA/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kanishka0306/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/Kanishka0306/DSA/tree/master/3894-traffic-signal-color) |
@@ -205,6 +207,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Kanishka0306/DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Tree
 |  |
 | ------- |
