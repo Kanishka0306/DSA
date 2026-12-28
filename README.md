@@ -103,6 +103,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/Kanishka0306/DSA/tree/master/0264-ugly-number-ii) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kanishka0306/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Kanishka0306/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Dynamic Programming
@@ -115,6 +116,7 @@
 | [0120-triangle](https://github.com/Kanishka0306/DSA/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Kanishka0306/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Kanishka0306/DSA/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/Kanishka0306/DSA/tree/master/0264-ugly-number-ii) |
 | [0322-coin-change](https://github.com/Kanishka0306/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Kanishka0306/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0746-min-cost-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -138,6 +140,7 @@
 | [0009-palindrome-number](https://github.com/Kanishka0306/DSA/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/Kanishka0306/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0070-climbing-stairs) |
+| [0264-ugly-number-ii](https://github.com/Kanishka0306/DSA/tree/master/0264-ugly-number-ii) |
 | [0829-consecutive-numbers-sum](https://github.com/Kanishka0306/DSA/tree/master/0829-consecutive-numbers-sum) |
 | [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Kanishka0306/DSA/tree/master/1137-n-th-tribonacci-number) |
@@ -207,6 +210,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/Kanishka0306/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Kanishka0306/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kanishka0306/DSA/tree/master/0217-contains-duplicate) |
+| [0264-ugly-number-ii](https://github.com/Kanishka0306/DSA/tree/master/0264-ugly-number-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Kanishka0306/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Memoization
 |  |
