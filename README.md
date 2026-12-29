@@ -44,12 +44,14 @@
 | [0802-find-eventual-safe-states](https://github.com/Kanishka0306/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/Kanishka0306/DSA/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Kanishka0306/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Kanishka0306/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Kanishka0306/DSA/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Kanishka0306/DSA/tree/master/0802-find-eventual-safe-states) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Array
 |  |
 | ------- |
@@ -80,6 +82,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kanishka0306/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1463-cherry-pickup-ii](https://github.com/Kanishka0306/DSA/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Kanishka0306/DSA/tree/master/1631-path-with-minimum-effort) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Kanishka0306/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kanishka0306/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Kanishka0306/DSA/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -130,6 +133,7 @@
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Kanishka0306/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/Kanishka0306/DSA/tree/master/1463-cherry-pickup-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Shortest Path
 |  |
 | ------- |
@@ -320,4 +324,12 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
