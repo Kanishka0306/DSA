@@ -146,6 +146,7 @@
 | [0009-palindrome-number](https://github.com/Kanishka0306/DSA/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/Kanishka0306/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/Kanishka0306/DSA/tree/master/0089-gray-code) |
 | [0264-ugly-number-ii](https://github.com/Kanishka0306/DSA/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/Kanishka0306/DSA/tree/master/0313-super-ugly-number) |
 | [0829-consecutive-numbers-sum](https://github.com/Kanishka0306/DSA/tree/master/0829-consecutive-numbers-sum) |
@@ -327,9 +328,14 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0089-gray-code](https://github.com/Kanishka0306/DSA/tree/master/0089-gray-code) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bitmask
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Backtracking
+|  |
+| ------- |
+| [0089-gray-code](https://github.com/Kanishka0306/DSA/tree/master/0089-gray-code) |
 <!---LeetCode Topics End-->
