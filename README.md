@@ -133,6 +133,7 @@
 | [1049-last-stone-weight-ii](https://github.com/Kanishka0306/DSA/tree/master/1049-last-stone-weight-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/Kanishka0306/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Kanishka0306/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Kanishka0306/DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1463-cherry-pickup-ii](https://github.com/Kanishka0306/DSA/tree/master/1463-cherry-pickup-ii) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -315,6 +316,7 @@
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/Kanishka0306/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Kanishka0306/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [3894-traffic-signal-color](https://github.com/Kanishka0306/DSA/tree/master/3894-traffic-signal-color) |
 ## Complete Knapsack
 |  |
