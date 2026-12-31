@@ -125,6 +125,7 @@
 | [0313-super-ugly-number](https://github.com/Kanishka0306/DSA/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/Kanishka0306/DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/Kanishka0306/DSA/tree/master/0416-partition-equal-subset-sum) |
+| [0516-longest-palindromic-subsequence](https://github.com/Kanishka0306/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Kanishka0306/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/Kanishka0306/DSA/tree/master/0931-minimum-falling-path-sum) |
@@ -312,6 +313,7 @@
 ## String
 |  |
 | ------- |
+| [0516-longest-palindromic-subsequence](https://github.com/Kanishka0306/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
 | [3894-traffic-signal-color](https://github.com/Kanishka0306/DSA/tree/master/3894-traffic-signal-color) |
 ## Complete Knapsack
