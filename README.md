@@ -103,6 +103,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Kanishka0306/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Kanishka0306/DSA/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Kanishka0306/DSA/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/Kanishka0306/DSA/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Kanishka0306/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [1631-path-with-minimum-effort](https://github.com/Kanishka0306/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Heap (Priority Queue)
@@ -346,4 +347,8 @@
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/Kanishka0306/DSA/tree/master/0089-gray-code) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kanishka0306/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
