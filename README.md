@@ -74,6 +74,7 @@
 | [0217-contains-duplicate](https://github.com/Kanishka0306/DSA/tree/master/0217-contains-duplicate) |
 | [0313-super-ugly-number](https://github.com/Kanishka0306/DSA/tree/master/0313-super-ugly-number) |
 | [0322-coin-change](https://github.com/Kanishka0306/DSA/tree/master/0322-coin-change) |
+| [0349-intersection-of-two-arrays](https://github.com/Kanishka0306/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0416-partition-equal-subset-sum](https://github.com/Kanishka0306/DSA/tree/master/0416-partition-equal-subset-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Kanishka0306/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0733-flood-fill](https://github.com/Kanishka0306/DSA/tree/master/0733-flood-fill) |
@@ -107,6 +108,7 @@
 | [0035-search-insert-position](https://github.com/Kanishka0306/DSA/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Kanishka0306/DSA/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/Kanishka0306/DSA/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/Kanishka0306/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Kanishka0306/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [1631-path-with-minimum-effort](https://github.com/Kanishka0306/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Heap (Priority Queue)
@@ -202,6 +204,7 @@
 | [0075-sort-colors](https://github.com/Kanishka0306/DSA/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Kanishka0306/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Kanishka0306/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0349-intersection-of-two-arrays](https://github.com/Kanishka0306/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Kanishka0306/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kanishka0306/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Sorting
@@ -213,6 +216,7 @@
 | [0075-sort-colors](https://github.com/Kanishka0306/DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Kanishka0306/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kanishka0306/DSA/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/Kanishka0306/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [1051-height-checker](https://github.com/Kanishka0306/DSA/tree/master/1051-height-checker) |
 | [3842-toggle-light-bulbs](https://github.com/Kanishka0306/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kanishka0306/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -231,6 +235,7 @@
 | [0169-majority-element](https://github.com/Kanishka0306/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kanishka0306/DSA/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/Kanishka0306/DSA/tree/master/0264-ugly-number-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/Kanishka0306/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Kanishka0306/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Kanishka0306/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Memoization
