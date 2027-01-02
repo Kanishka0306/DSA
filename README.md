@@ -224,6 +224,7 @@
 | [0169-majority-element](https://github.com/Kanishka0306/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kanishka0306/DSA/tree/master/0217-contains-duplicate) |
 | [0264-ugly-number-ii](https://github.com/Kanishka0306/DSA/tree/master/0264-ugly-number-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kanishka0306/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Kanishka0306/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Memoization
 |  |
@@ -320,6 +321,7 @@
 | [0583-delete-operation-for-two-strings](https://github.com/Kanishka0306/DSA/tree/master/0583-delete-operation-for-two-strings) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Kanishka0306/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Kanishka0306/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/Kanishka0306/DSA/tree/master/3894-traffic-signal-color) |
 ## Complete Knapsack
 |  |
