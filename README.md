@@ -83,6 +83,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kanishka0306/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1463-cherry-pickup-ii](https://github.com/Kanishka0306/DSA/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Kanishka0306/DSA/tree/master/1631-path-with-minimum-effort) |
+| [1672-richest-customer-wealth](https://github.com/Kanishka0306/DSA/tree/master/1672-richest-customer-wealth) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Kanishka0306/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Kanishka0306/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kanishka0306/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -96,6 +97,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kanishka0306/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1463-cherry-pickup-ii](https://github.com/Kanishka0306/DSA/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Kanishka0306/DSA/tree/master/1631-path-with-minimum-effort) |
+| [1672-richest-customer-wealth](https://github.com/Kanishka0306/DSA/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
 |  |
 | ------- |
