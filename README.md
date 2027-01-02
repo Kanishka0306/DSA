@@ -80,6 +80,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Kanishka0306/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/Kanishka0306/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1049-last-stone-weight-ii](https://github.com/Kanishka0306/DSA/tree/master/1049-last-stone-weight-ii) |
+| [1051-height-checker](https://github.com/Kanishka0306/DSA/tree/master/1051-height-checker) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Kanishka0306/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1463-cherry-pickup-ii](https://github.com/Kanishka0306/DSA/tree/master/1463-cherry-pickup-ii) |
 | [1631-path-with-minimum-effort](https://github.com/Kanishka0306/DSA/tree/master/1631-path-with-minimum-effort) |
@@ -212,6 +213,7 @@
 | [0075-sort-colors](https://github.com/Kanishka0306/DSA/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Kanishka0306/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kanishka0306/DSA/tree/master/0217-contains-duplicate) |
+| [1051-height-checker](https://github.com/Kanishka0306/DSA/tree/master/1051-height-checker) |
 | [3842-toggle-light-bulbs](https://github.com/Kanishka0306/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Kanishka0306/DSA/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Simulation
@@ -281,6 +283,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Kanishka0306/DSA/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Kanishka0306/DSA/tree/master/1051-height-checker) |
 ## Combinatorics
 |  |
 | ------- |
@@ -362,4 +365,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Kanishka0306/DSA/tree/master/0278-first-bad-version) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Kanishka0306/DSA/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
