@@ -133,6 +133,7 @@
 | [0931-minimum-falling-path-sum](https://github.com/Kanishka0306/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1025-divisor-game](https://github.com/Kanishka0306/DSA/tree/master/1025-divisor-game) |
 | [1049-last-stone-weight-ii](https://github.com/Kanishka0306/DSA/tree/master/1049-last-stone-weight-ii) |
+| [1092-shortest-common-supersequence](https://github.com/Kanishka0306/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1137-n-th-tribonacci-number](https://github.com/Kanishka0306/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Kanishka0306/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
@@ -319,6 +320,7 @@
 | ------- |
 | [0516-longest-palindromic-subsequence](https://github.com/Kanishka0306/DSA/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/Kanishka0306/DSA/tree/master/0583-delete-operation-for-two-strings) |
+| [1092-shortest-common-supersequence](https://github.com/Kanishka0306/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Kanishka0306/DSA/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Kanishka0306/DSA/tree/master/1796-second-largest-digit-in-a-string) |
@@ -335,6 +337,7 @@
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/Kanishka0306/DSA/tree/master/0583-delete-operation-for-two-strings) |
+| [1092-shortest-common-supersequence](https://github.com/Kanishka0306/DSA/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka0306/DSA/tree/master/1143-longest-common-subsequence) |
 ## Bit Manipulation
 |  |
